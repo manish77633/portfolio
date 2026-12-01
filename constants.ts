@@ -29,7 +29,42 @@ export const SKILLS = [
 ];
 
 export const PROJECTS: Project[] = [
-
+  {
+    id: 13,
+    title: "Movictel — Digital Marketing & Services Website",
+    description: "A responsive digital marketing agency website showcasing real estate campaigns, customer communication and web development services. Built with interactive animations, editable content and clear paths to explore services or book a consultation.",
+    technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS", "GSAP", "Framer Motion"],
+    imageUrl: "/assets/movictel.png",
+    githubUrl: "https://github.com/manish77633",
+    liveUrl: "https://movictel-v2.vercel.app"
+  },
+  {
+    id: 14,
+    title: "Reelancer — Creative Studio & Video Portfolio",
+    description: "A responsive creative studio website showcasing short-form video, social campaigns, and brand content. Visitors can watch sample reels, browse case studies and the production toolkit, and submit project inquiries through a form with server-side validation.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Lucide React"],
+    imageUrl: "/assets/reelancer.png",
+    githubUrl: "https://github.com/manish77633/reelancer",
+    liveUrl: "https://reelancer.vercel.app/"
+  },
+  {
+    id: 15,
+    title: "Shree Mahavir Fincorp — Bilingual Lending Website",
+    description: "A bilingual lending website where individuals and small businesses can explore loan products, estimate monthly payments with an EMI calculator, and submit enquiries. An admin dashboard manages website content, media, SEO, and incoming enquiries.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "MongoDB", "Cloudinary", "Tiptap"],
+    imageUrl: "/assets/smf.png",
+    githubUrl: "https://github.com/manish77633/smf",
+    liveUrl: "https://smf-brown.vercel.app/"
+  },
+  {
+    id: 16,
+    title: "Pushkar Camel Fair — Travel & Cultural Guide",
+    description: "A responsive travel guide to Rajasthan’s Pushkar Camel Fair featuring the fair programme, local culture, photography tips, a photo gallery, and curated tour itineraries. Visitors can send trip enquiries through a serverless contact form.",
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Vercel Functions", "Nodemailer"],
+    imageUrl: "/assets/pushkar.png",
+    githubUrl: "https://github.com/manish77633/pushkar",
+    liveUrl: "https://pushkarcamelfair.com/"
+  },
   {
     id: 1,
     title: "DotCom Growth - Digital Marketing Website",
