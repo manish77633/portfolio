@@ -39,6 +39,15 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://movictel-v2.vercel.app"
   },
   {
+    id: 17,
+    title: "Movictel CRM, Customer Management Platform",
+    description: "A responsive CRM platform designed to manage leads, customers, campaigns, communication and follow-ups. It helps digital marketing teams organize business data, track sales activities and manage customer relationships from a centralized dashboard.",
+    technologies: ["Next.js", "React", "JavaScript", "Tailwind CSS", "GSAP", "Framer Motion"],
+    imageUrl: "/assets/movictel-crm.jpg",
+    githubUrl: "https://github.com/manish77633",
+    liveUrl: "https://wandering-purple-hyena-06.hostingersite.com/"
+  },
+  {
     id: 14,
     title: "Reelancer — Creative Studio & Video Portfolio",
     description: "A responsive creative studio website showcasing short-form video, social campaigns, and brand content. Visitors can watch sample reels, browse case studies and the production toolkit, and submit project inquiries through a form with server-side validation.",
